@@ -1,0 +1,3 @@
+# OCR sem pacote de sistema, para desenvolvimento local sem Tesseract.
+# Modelos ONNX (PaddleOCR) já vêm dentro do pacote: nada é baixado em tempo de execução.
+rapidocr-onnxruntime>=1.2

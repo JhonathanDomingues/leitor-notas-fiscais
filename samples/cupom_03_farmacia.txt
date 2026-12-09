@@ -1,0 +1,29 @@
+          DROGARIA SAUDE EXEMPLO LTDA
+      CNPJ: 45.678.901/0001-75  IE: ISENTO
+     RUA FICTICIA DA SAUDE, 45 - SANTOS/SP
+------------------------------------------------
+       Documento Auxiliar da Nota Fiscal
+            de Consumidor Eletronica
+------------------------------------------------
+ITEM DESCRICAO        QTD UN x VL UNIT  VL TOTAL
+001 DIPIRONA 500MG 10CP 2 UN x 8,90        17,80
+002 VITAMINA C 1G 30CP 1 UN x 32,50        32,50
+003 PROTETOR SOLAR FPS50 1 UN x 59,90      59,90
+------------------------------------------------
+QTD. TOTAL DE ITENS                            3
+SUBTOTAL R$                               110,20
+DESCONTO R$                                 3,20
+TOTAL R$                                  107,00
+FORMA DE PAGAMENTO                    VALOR PAGO
+CARTAO DE CREDITO                         107,00
+------------------------------------------------
+        Consulte pela Chave de Acesso em
+      www.fazenda.sp.gov.br/nfce/consulta
+         3526 1145 6789 0100 0175 6500
+            1000 0003 0110 2383 6194
+------------------------------------------------
+          CONSUMIDOR NAO IDENTIFICADO
+          NFC-e n 000000301 Serie 001
+          Emissao: 18/11/2026 10:05:44
+   Protocolo de Autorizacao: 135260000012345
+     DOCUMENTO FICTICIO - SEM VALOR FISCAL

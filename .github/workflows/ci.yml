@@ -1,0 +1,51 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      # drivers locais: SQLite, pasta, fila síncrona/memória, fakeredis e OCR sidecar
+      - run: pytest -q
+
+  ocr-tesseract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar Tesseract com o idioma português
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-por
+          tesseract --version
+          tesseract --list-langs
+      - run: pip install -r requirements-dev.txt
+      - name: Integração com OCR real sobre os samples
+        run: OCR_TEST_ENGINE=tesseract pytest -m ocr -v
+
+  compose-smoke:
+    runs-on: ubuntu-latest
+    needs: testes
+    steps:
+      - uses: actions/checkout@v4
+      - name: Subir api, worker, redis, postgres e minio e processar um cupom
+        run: scripts/smoke_compose.sh
+      - name: Logs em caso de falha
+        if: failure()
+        run: docker compose logs --no-color
+      - name: Derrubar
+        if: always()
+        run: docker compose down -v

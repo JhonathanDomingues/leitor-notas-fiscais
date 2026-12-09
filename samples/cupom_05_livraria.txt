@@ -1,0 +1,28 @@
+        LIVRARIA LER MAIS FICTICIA LTDA
+      CNPJ: 34.567.812/0001-35  IE: ISENTO
+       PRACA DOS DADOS, 10 - SAO PAULO/SP
+------------------------------------------------
+       Documento Auxiliar da Nota Fiscal
+            de Consumidor Eletronica
+------------------------------------------------
+ITEM DESCRICAO        QTD UN x VL UNIT  VL TOTAL
+001 LIVRO ALGORITMOS 1 UN x 89,90          89,90
+002 CADERNO 10 MATERIAS 2 UN x 24,50       49,00
+003 CANETA AZUL CX12 1 CX x 18,00          18,00
+------------------------------------------------
+QTD. TOTAL DE ITENS                            3
+TOTAL R$                                  156,90
+FORMA DE PAGAMENTO                    VALOR PAGO
+DINHEIRO                                  160,00
+TROCO R$                                    3,10
+------------------------------------------------
+        Consulte pela Chave de Acesso em
+      www.fazenda.sp.gov.br/nfce/consulta
+         3526 1134 5678 1200 0135 6500
+            1000 0000 5510 0435 5458
+------------------------------------------------
+          CONSUMIDOR NAO IDENTIFICADO
+          NFC-e n 000000055 Serie 001
+          Emissao: 25/11/2026 16:20:31
+   Protocolo de Autorizacao: 135260000012345
+     DOCUMENTO FICTICIO - SEM VALOR FISCAL

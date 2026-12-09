@@ -1,0 +1,22 @@
+[project]
+name = "leitor-notas-fiscais"
+version = "0.1.0"
+description = "OCR assíncrono de cupons e notas fiscais (NFC-e) para controle de despesas"
+requires-python = ">=3.12"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not ocr'"
+markers = [
+    "ocr: integração com um motor de OCR real (Tesseract ou RapidOCR). Rode com `pytest -m ocr`.",
+]
+filterwarnings = ["ignore::DeprecationWarning:rapidocr_onnxruntime.*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

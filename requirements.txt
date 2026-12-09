@@ -1,0 +1,20 @@
+# API e worker
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pydantic-settings>=2.3
+sqlalchemy>=2.0.30
+alembic>=1.13
+psycopg[binary]>=3.2
+httpx>=0.27
+# arquivos, OCR e PDF
+pillow>=10.4
+pdfplumber>=0.11
+pytesseract>=0.3.10
+# fila e storage de produção
+rq>=2.0
+redis>=5.0
+boto3>=1.34
+# LLM opcional (LLM_PROVIDER=anthropic); openai e ollama usam httpx
+anthropic>=2.19

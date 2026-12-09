@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.6
+fpdf2>=2.7      # gerador de cupons (PDF com texto)
+rich>=13.0      # SVG de terminal em docs/
+fakeredis>=2.20   # testes do driver redis (RQ) sem servidor
+moto[s3]>=5.0     # testes do driver S3 sem MinIO
